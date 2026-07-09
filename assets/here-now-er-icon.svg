@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b3e"/>
+      <stop offset="0.55" stop-color="#16295c"/>
+      <stop offset="1" stop-color="#2a3f7e"/>
+    </linearGradient>
+    <linearGradient id="dawn" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff9d5c" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ff9d5c" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="moonglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.6" stop-color="#fff3c4" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fff3c4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="600" rx="120" fill="url(#night)"/>
+  <rect y="380" width="600" height="220" rx="120" fill="url(#dawn)"/>
+
+  <!-- stars -->
+  <g fill="#ffffff">
+    <circle cx="112" cy="108" r="4" opacity="0.9"/>
+    <circle cx="196" cy="72" r="2.5" opacity="0.6"/>
+    <circle cx="88" cy="210" r="2.5" opacity="0.5"/>
+    <circle cx="510" cy="150" r="3" opacity="0.7"/>
+    <circle cx="468" cy="84" r="2" opacity="0.5"/>
+    <circle cx="540" cy="252" r="2" opacity="0.4"/>
+    <circle cx="150" cy="300" r="2" opacity="0.35"/>
+  </g>
+
+  <!-- crescent moon -->
+  <g>
+    <circle cx="432" cy="150" r="86" fill="url(#moonglow)" transform="scale(1.6)" transform-origin="432 150"/>
+    <path d="M 470 96 A 62 62 0 1 0 470 204 A 50 50 0 1 1 470 96 Z" fill="#ffe9a8"/>
+  </g>
+
+  <!-- medical cross -->
+  <g>
+    <rect x="238" y="196" width="124" height="308" rx="34" fill="#ffffff"/>
+    <rect x="146" y="288" width="308" height="124" rx="34" fill="#ffffff"/>
+    <rect x="238" y="196" width="124" height="308" rx="34" fill="#ff5c5c" transform="translate(0,0) scale(0.82)" transform-origin="300 350"/>
+    <rect x="146" y="288" width="308" height="124" rx="34" fill="#ff5c5c" transform="scale(0.82)" transform-origin="300 350"/>
+  </g>
+
+  <!-- service name -->
+  <text x="300" y="558" text-anchor="middle"
+        font-family="Apple SD Gothic Neo, AppleGothic, sans-serif"
+        font-size="50" font-weight="800" fill="#ffffff">지금 여기 응급실</text>
+</svg>

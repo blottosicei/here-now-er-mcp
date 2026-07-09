@@ -1,0 +1,15 @@
+[Unit]
+Description=지금 여기 응급실 MCP 서버
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/here-now-er
+EnvironmentFile=/opt/here-now-er/.env
+ExecStart=/usr/bin/node /opt/here-now-er/dist/index.js
+Restart=always
+RestartSec=3
+# 무중단(안정성 심사 항목) — 크래시 시 3초 후 자동 재시작
+
+[Install]
+WantedBy=multi-user.target
